@@ -1,0 +1,67 @@
+{
+  "model": "RandomForestRegressor",
+  "forecast_horizon_hours": 6,
+  "feature_columns": [
+    "LAT",
+    "LON",
+    "PREV_DELTA_LAT",
+    "PREV_DELTA_LON",
+    "WIND_KT",
+    "MONTH_SIN",
+    "MONTH_COS",
+    "HOUR_SIN",
+    "HOUR_COS"
+  ],
+  "target_columns": [
+    "DELTA_LAT",
+    "DELTA_LON"
+  ],
+  "split": {
+    "train_rows": 246554,
+    "validation_rows": 18002,
+    "test_rows": 17905,
+    "train_storms": 4244,
+    "validation_storms": 340,
+    "test_storms": 315
+  },
+  "baselines": {
+    "stationary": {
+      "samples": 17905,
+      "mean_error_km": 107.93,
+      "median_error_km": 94.1,
+      "p90_error_km": 190.26,
+      "mae_latitude_degrees": 0.4827,
+      "mae_longitude_degrees": 0.8241
+    },
+    "motion_persistence": {
+      "samples": 17905,
+      "mean_error_km": 33.23,
+      "median_error_km": 24.71,
+      "p90_error_km": 64.04,
+      "mae_latitude_degrees": 0.1782,
+      "mae_longitude_degrees": 0.4566
+    }
+  },
+  "validation": {
+    "samples": 18002,
+    "mean_error_km": 31.85,
+    "median_error_km": 25.8,
+    "p90_error_km": 61.04,
+    "mae_latitude_degrees": 0.1753,
+    "mae_longitude_degrees": 0.3908
+  },
+  "test": {
+    "samples": 17905,
+    "mean_error_km": 32.95,
+    "median_error_km": 26.88,
+    "p90_error_km": 62.41,
+    "mae_latitude_degrees": 0.1792,
+    "mae_longitude_degrees": 0.3776
+  },
+  "notes": [
+    "Splits are chronological and storm-disjoint.",
+    "2026 and later observations are excluded from evaluation.",
+    "Results are historical offline evaluation, not operational forecast skill.",
+    "The motion-persistence baseline assumes the previous displacement represents approximately three hours of movement."
+  ]
+}

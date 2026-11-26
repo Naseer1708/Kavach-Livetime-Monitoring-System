@@ -1,0 +1,245 @@
+{
+  "model": "direct six-hour TCN",
+  "evaluation_mode": "validation_only",
+  "best_epoch": 26,
+  "best_validation_mean_error_km": 30.38646712030096,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "sequence_shape": [
+    8,
+    10
+  ],
+  "feature_count": 10,
+  "sample_counts": {
+    "train": 214143,
+    "validation": 15619
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.0967885153769143,
+      "validation_loss": 0.05173359264545293,
+      "validation_mean_error_km": 33.296576630505506
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.06617033718816971,
+      "validation_loss": 0.04912463554326471,
+      "validation_mean_error_km": 32.23353451477993
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0634107839154153,
+      "validation_loss": 0.04831078196828943,
+      "validation_mean_error_km": 31.87225202646609
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.06213322066186293,
+      "validation_loss": 0.0472414412555583,
+      "validation_mean_error_km": 31.61450822395316
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.06151996745006007,
+      "validation_loss": 0.04723837420991192,
+      "validation_mean_error_km": 31.57028083407656
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.06055886218990137,
+      "validation_loss": 0.04695374064509531,
+      "validation_mean_error_km": 31.527945862589917
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.06014078267374337,
+      "validation_loss": 0.04628253544498493,
+      "validation_mean_error_km": 31.279771897849727
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.05976015647288307,
+      "validation_loss": 0.0463610465171277,
+      "validation_mean_error_km": 31.34833527452119
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.05937531995814051,
+      "validation_loss": 0.045828618321977294,
+      "validation_mean_error_km": 31.05022489860399
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.05919292254715851,
+      "validation_loss": 0.04593752327085503,
+      "validation_mean_error_km": 31.188561358535942
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.05887360604433365,
+      "validation_loss": 0.04561474596734152,
+      "validation_mean_error_km": 31.05372616856177
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.05831659675767713,
+      "validation_loss": 0.04508407580940471,
+      "validation_mean_error_km": 30.906780028977323
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.058187031060163444,
+      "validation_loss": 0.04529941104539943,
+      "validation_mean_error_km": 30.913238308401883
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.05801569768724235,
+      "validation_loss": 0.04517450601595206,
+      "validation_mean_error_km": 30.887389536311794
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.05788415215287495,
+      "validation_loss": 0.04491245478193207,
+      "validation_mean_error_km": 30.75619332793628
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.05812059711829188,
+      "validation_loss": 0.04482252640697736,
+      "validation_mean_error_km": 30.753459109293093
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.057675550480762276,
+      "validation_loss": 0.044983871198861,
+      "validation_mean_error_km": 30.763914057009103
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.057474809178572776,
+      "validation_loss": 0.04561112107861339,
+      "validation_mean_error_km": 30.893192119208585
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.057014235627576314,
+      "validation_loss": 0.04526518435154295,
+      "validation_mean_error_km": 30.978409948733123
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.05712806329025079,
+      "validation_loss": 0.044711082638057995,
+      "validation_mean_error_km": 30.736998095428614
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.05723721060544578,
+      "validation_loss": 0.0441986077627125,
+      "validation_mean_error_km": 30.580653498562018
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.05688772691325309,
+      "validation_loss": 0.04494690922962405,
+      "validation_mean_error_km": 30.675222383534845
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.05689336795040959,
+      "validation_loss": 0.04426345444762056,
+      "validation_mean_error_km": 30.679976272418788
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.05663356243997147,
+      "validation_loss": 0.0443507384257697,
+      "validation_mean_error_km": 30.640984831356228
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.05657651916155046,
+      "validation_loss": 0.0442964934321599,
+      "validation_mean_error_km": 30.725230463921694
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.05636178941151255,
+      "validation_loss": 0.04377039410405248,
+      "validation_mean_error_km": 30.38646712030096
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.0564698142130454,
+      "validation_loss": 0.044350326364633715,
+      "validation_mean_error_km": 30.719018975024873
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.05603985611399463,
+      "validation_loss": 0.04441081746202004,
+      "validation_mean_error_km": 30.72533480726383
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.05616414977228597,
+      "validation_loss": 0.044531549495642545,
+      "validation_mean_error_km": 30.822165473712957
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.056032373440125204,
+      "validation_loss": 0.04386211035241161,
+      "validation_mean_error_km": 30.486506213218426
+    },
+    {
+      "epoch": 31,
+      "train_loss": 0.05576212688095337,
+      "validation_loss": 0.04362951033449416,
+      "validation_mean_error_km": 30.418340663375538
+    },
+    {
+      "epoch": 32,
+      "train_loss": 0.05568871504007335,
+      "validation_loss": 0.04374943807009424,
+      "validation_mean_error_km": 30.440653344668295
+    },
+    {
+      "epoch": 33,
+      "train_loss": 0.055638361147771154,
+      "validation_loss": 0.04399163899041068,
+      "validation_mean_error_km": 30.54776575717597
+    },
+    {
+      "epoch": 34,
+      "train_loss": 0.05576474863941226,
+      "validation_loss": 0.04430289306612347,
+      "validation_mean_error_km": 30.632658085812306
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.05564205259535822,
+      "validation_loss": 0.04437926557191478,
+      "validation_mean_error_km": 30.489716883986734
+    },
+    {
+      "epoch": 36,
+      "train_loss": 0.055499363173458265,
+      "validation_loss": 0.04420025240885356,
+      "validation_mean_error_km": 30.49914708234363
+    }
+  ],
+  "artifacts": {
+    "model": "C:\\Users\\sohel\\Downloads\\StormPath_AI_MLOps\\stormpath_ai\\app\\models\\experiments\\tcn_tuning\\TCN_C_dropout025\\track_6h_tcn.pt",
+    "metrics": "C:\\Users\\sohel\\Downloads\\StormPath_AI_MLOps\\stormpath_ai\\app\\models\\experiments\\tcn_tuning\\TCN_C_dropout025\\track_6h_tcn_metrics.json",
+    "history": "results\\validation\\track_6h_tcn_training_history.csv"
+  },
+  "notes": [
+    "Best checkpoint selected using validation mean haversine error.",
+    "Test predictions and test metrics were not evaluated in this run.",
+    "Target scaling was fitted using training data only."
+  ]
+}

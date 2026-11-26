@@ -1,0 +1,85 @@
+{
+  "model_type": "XGBoost",
+  "forecast_horizon_hours": 6,
+  "features": [
+    "LAT",
+    "LON",
+    "PREV_DELTA_LAT",
+    "PREV_DELTA_LON",
+    "WIND_KT",
+    "MONTH_SIN",
+    "MONTH_COS",
+    "HOUR_SIN",
+    "HOUR_COS"
+  ],
+  "targets": [
+    "DELTA_LAT",
+    "DELTA_LON"
+  ],
+  "split": {
+    "train_rows": 246554,
+    "validation_rows": 18002,
+    "test_rows": 17905,
+    "train_storms": 4244,
+    "validation_storms": 340,
+    "test_storms": 315
+  },
+  "baselines": {
+    "stationary": {
+      "samples": 17905,
+      "mean_error_km": 107.93,
+      "median_error_km": 94.1,
+      "p90_error_km": 190.26,
+      "mae_latitude_degrees": 0.4827,
+      "mae_longitude_degrees": 0.8241
+    },
+    "motion_persistence": {
+      "samples": 17905,
+      "mean_error_km": 33.23,
+      "median_error_km": 24.71,
+      "p90_error_km": 64.04,
+      "mae_latitude_degrees": 0.1782,
+      "mae_longitude_degrees": 0.4566
+    }
+  },
+  "validation": {
+    "samples": 18002,
+    "mean_error_km": 31.1,
+    "median_error_km": 25.15,
+    "p90_error_km": 59.68,
+    "mae_latitude_degrees": 0.1713,
+    "mae_longitude_degrees": 0.3067
+  },
+  "test": {
+    "samples": 17905,
+    "mean_error_km": 32.07,
+    "median_error_km": 26.04,
+    "p90_error_km": 60.83,
+    "mae_latitude_degrees": 0.1752,
+    "mae_longitude_degrees": 0.3913
+  },
+  "feature_importance": {
+    "DELTA_LAT": {
+      "PREV_DELTA_LAT": 0.868845,
+      "LAT": 0.066456,
+      "PREV_DELTA_LON": 0.021227,
+      "WIND_KT": 0.012883,
+      "LON": 0.008042,
+      "MONTH_COS": 0.007977,
+      "MONTH_SIN": 0.005645,
+      "HOUR_COS": 0.004475,
+      "HOUR_SIN": 0.004449
+    },
+    "DELTA_LON": {
+      "PREV_DELTA_LON": 0.915247,
+      "LAT": 0.034705,
+      "MONTH_SIN": 0.013542,
+      "MONTH_COS": 0.011679,
+      "LON": 0.007346,
+      "PREV_DELTA_LAT": 0.006132,
+      "WIND_KT": 0.004424,
+      "HOUR_SIN": 0.003516,
+      "HOUR_COS": 0.00341
+    }
+  }
+}

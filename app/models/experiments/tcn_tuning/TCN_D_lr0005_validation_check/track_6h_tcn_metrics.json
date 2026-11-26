@@ -1,0 +1,35 @@
+{
+  "model": "direct six-hour TCN",
+  "evaluation_mode": "validation_only",
+  "best_epoch": 1,
+  "best_validation_mean_error_km": 33.473047486850156,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "sequence_shape": [
+    8,
+    10
+  ],
+  "feature_count": 10,
+  "sample_counts": {
+    "train": 214143,
+    "validation": 15619
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.10506482404618075,
+      "validation_loss": 0.05274794402180656,
+      "validation_mean_error_km": 33.473047486850156
+    }
+  ],
+  "artifacts": {
+    "model": "app\\models\\experiments\\tcn_tuning\\TCN_D_lr0005_validation_check\\track_6h_tcn.pt",
+    "metrics": "app\\models\\experiments\\tcn_tuning\\TCN_D_lr0005_validation_check\\track_6h_tcn_metrics.json",
+    "history": "results\\validation\\track_6h_tcn_training_history.csv"
+  },
+  "notes": [
+    "Best checkpoint selected using validation mean haversine error.",
+    "Test predictions and test metrics were not evaluated in this run.",
+    "Target scaling was fitted using training data only."
+  ]
+}
